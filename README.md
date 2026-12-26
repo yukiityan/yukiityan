@@ -1,1 +1,3 @@
-<img width="736" height="478" alt="jLpkCNKIabQskNDk2Vb-QP9Mf0FAwj53qfQ8vVt0U8hY6eSK51pq_KF6K5Wao8II16CdF_bZs7LGj3wenOyUKTOS" src="https://github.com/user-attachments/assets/f5427f07-7b8a-4ee3-99b8-e0c84d309cef" />
+<img width="893" height="334" alt="ДИОДЕССЫ" src="https://github.com/user-attachments/assets/5f47f2c2-fea8-4796-ae3c-6fcf19f797d8" />
+
+ДИОДЕССЫ КАНОН
